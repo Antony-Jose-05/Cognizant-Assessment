@@ -1,0 +1,10 @@
+# Maven / Java build output
+**/target/
+*.class
+*.jar
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
