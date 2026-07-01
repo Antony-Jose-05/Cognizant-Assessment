@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="dept1" class="com.cognizant.springlearn.model.Department">
+        <property name="id" value="1"/>
+        <property name="name" value="Engineering"/>
+    </bean>
+
+    <bean id="dept2" class="com.cognizant.springlearn.model.Department">
+        <property name="id" value="2"/>
+        <property name="name" value="Finance"/>
+    </bean>
+
+    <bean id="dept3" class="com.cognizant.springlearn.model.Department">
+        <property name="id" value="3"/>
+        <property name="name" value="HR"/>
+    </bean>
+
+    <bean id="skill1" class="com.cognizant.springlearn.model.Skill">
+        <property name="id" value="1"/>
+        <property name="name" value="Angular"/>
+    </bean>
+
+    <bean id="skill2" class="com.cognizant.springlearn.model.Skill">
+        <property name="id" value="2"/>
+        <property name="name" value="Spring Boot"/>
+    </bean>
+
+    <bean id="skill3" class="com.cognizant.springlearn.model.Skill">
+        <property name="id" value="3"/>
+        <property name="name" value="SQL"/>
+    </bean>
+
+    <bean id="skillsA" class="java.util.ArrayList">
+        <constructor-arg>
+            <list>
+                <ref bean="skill1"/>
+                <ref bean="skill2"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+    <bean id="skillsB" class="java.util.ArrayList">
+        <constructor-arg>
+            <list>
+                <ref bean="skill2"/>
+                <ref bean="skill3"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+    <bean id="skillsC" class="java.util.ArrayList">
+        <constructor-arg>
+            <list>
+                <ref bean="skill1"/>
+                <ref bean="skill3"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+    <bean id="employee1" class="com.cognizant.springlearn.model.Employee">
+        <property name="id" value="1"/>
+        <property name="name" value="Asha"/>
+        <property name="salary" value="54000"/>
+        <property name="permanent" value="true"/>
+        <property name="dateOfBirth" value="1998-06-12"/>
+        <property name="department" ref="dept1"/>
+        <property name="skillList" ref="skillsA"/>
+    </bean>
+
+    <bean id="employee2" class="com.cognizant.springlearn.model.Employee">
+        <property name="id" value="2"/>
+        <property name="name" value="Ravi"/>
+        <property name="salary" value="62000"/>
+        <property name="permanent" value="true"/>
+        <property name="dateOfBirth" value="1995-02-18"/>
+        <property name="department" ref="dept2"/>
+        <property name="skillList" ref="skillsB"/>
+    </bean>
+
+    <bean id="employee3" class="com.cognizant.springlearn.model.Employee">
+        <property name="id" value="3"/>
+        <property name="name" value="Mira"/>
+        <property name="salary" value="47000"/>
+        <property name="permanent" value="false"/>
+        <property name="dateOfBirth" value="2000-09-02"/>
+        <property name="department" ref="dept1"/>
+        <property name="skillList" ref="skillsC"/>
+    </bean>
+
+    <bean id="employee4" class="com.cognizant.springlearn.model.Employee">
+        <property name="id" value="4"/>
+        <property name="name" value="John"/>
+        <property name="salary" value="51000"/>
+        <property name="permanent" value="true"/>
+        <property name="dateOfBirth" value="1997-12-21"/>
+        <property name="department" ref="dept3"/>
+        <property name="skillList" ref="skillsA"/>
+    </bean>
+
+    <bean id="employeeList" class="java.util.ArrayList">
+        <constructor-arg>
+            <list>
+                <ref bean="employee1"/>
+                <ref bean="employee2"/>
+                <ref bean="employee3"/>
+                <ref bean="employee4"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+    <bean id="departmentList" class="java.util.ArrayList">
+        <constructor-arg>
+            <list>
+                <ref bean="dept1"/>
+                <ref bean="dept2"/>
+                <ref bean="dept3"/>
+            </list>
+        </constructor-arg>
+    </bean>
+</beans>
