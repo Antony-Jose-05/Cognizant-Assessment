@@ -6,5 +6,10 @@
 # Logs
 *.log
 
+# Node / React
+**/node_modules/
+**/dist/
+**/coverage/
+
 # macOS
 .DS_Store

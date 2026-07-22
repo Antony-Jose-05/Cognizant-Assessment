@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Cohort Details Component > should always render same html 1`] = `
+<DocumentFragment>
+  <div
+    data-cohort-code="INTADMDF10"
+    data-testid="cohort-card"
+  >
+    <h3>
+      INTADMDF10
+    </h3>
+    <p>
+      Java FSE
+    </p>
+    <p>
+      Malarvizhi
+    </p>
+  </div>
+</DocumentFragment>
+`;

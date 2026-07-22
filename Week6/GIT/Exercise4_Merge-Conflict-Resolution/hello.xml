@@ -1,0 +1,5 @@
+<hello>
+  <message>Hello from master branch</message>
+  <message>Hello from GitWork branch</message>
+  <note>Conflict resolved by keeping both updates.</note>
+</hello>
